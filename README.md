@@ -1,11 +1,17 @@
-[![Discord Presence](https://lanyard.cnrad.dev/api/886478645189824552?idleMessage=Sleeping!)](https://discord.com/users/886478645189824552)
-
 <p align="center">
+  <a href="https://discord.com/users/886478645189824552">
+    <img
+      src="https://lanyard.cnrad.dev/api/886478645189824552?idleMessage=Sleeping"
+      alt="@nandu.fr"
+    >
+  </a>
+  <br><br>
+
   <a href="/">
-      <img 
-      src="https://count.getloli.com/@nandubit?theme=booru-lewd&padding=5&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" 
+    <img
+      src="https://count.getloli.com/@nandubit?theme=booru-lewd&padding=5&offset=0&align=top&scale=1&pixelated=1&darkmode=auto"
       alt="View Count"
-      >
+    >
   </a>
 </p>
 
