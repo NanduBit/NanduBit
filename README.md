@@ -11,6 +11,7 @@
     <img
       src="https://count.getloli.com/@nandubit?theme=booru-lewd&padding=5&offset=0&align=top&scale=1&pixelated=1&darkmode=auto"
       alt="View Count"
+      width="50%"
     >
   </a>
 </p>
